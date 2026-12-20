@@ -1,0 +1,16 @@
+@media (max-width: 719px) {
+  .search_dropdown {
+    width: calc(100% - 40px);
+    max-width: 720px;
+  }
+  .search_title,
+  .search_subtitle,
+  .search_option {
+    width: 100%;
+  }
+}
+@media (max-width: 420px) {
+  .search_dropdown {
+    width: calc(100% - 24px);
+  }
+}

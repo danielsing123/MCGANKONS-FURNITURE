@@ -1,0 +1,28 @@
+@media (max-width: 700px) {
+  .message_confirmation_content {
+    padding: 36px 5%;
+  }
+  .message_confirmation_heading h1 {
+    font-size: 34px;
+  }
+  .message_confirmation_thank {
+    font-size: 18px;
+  }
+  .message_confirmation_note {
+    font-size: 16px;
+  }
+  .message_confirmation_primary {
+    width: 100%;
+  }
+}
+@media (max-width: 420px) {
+  .message_confirmation_heading {
+    align-items: flex-start;
+  }
+  .message_confirmation_heading h1 {
+    font-size: 27px;
+  }
+  .message_confirmation_check {
+    margin-top: 2px;
+  }
+}

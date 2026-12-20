@@ -1,0 +1,224 @@
+@media (max-width: 1440px) {
+  .contact_item_email {
+    margin-top: 110px;
+  }
+  .contact_item_address {
+    margin-top: 120px;
+  }
+  .contact_line {
+    font-size: 22px;
+  }
+  .contact_item_phone .contact_line_2 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .contact_left {
+    width: 42%;
+  }
+  .contact_right {
+    width: 55%;
+  }
+  .contact_icon_box {
+    width: 64px;
+  }
+  .contact_icon_phone {
+    width: 38px;
+  }
+  .contact_icon_email {
+    width: 40px;
+  }
+  .contact_icon_address {
+    width: 27px;
+  }
+  .contact_item_email {
+    margin-top: 90px;
+  }
+  .contact_item_address {
+    margin-top: 100px;
+  }
+  .contact_line {
+    font-size: 19px;
+  }
+  .contact_item_phone .contact_line_2 {
+    font-size: 17px;
+  }
+  .follow_wrapper {
+    margin-top: 60px;
+  }
+  .follow_title {
+    font-size: 20px;
+  }
+  .social_icon_wrapper {
+    font-size: 38px;
+  }
+  .social_label {
+    font-size: 15px;
+  }
+  .social_row {
+    gap: 24px;
+  }
+  .contact_input {
+    height: 90px;
+    margin-bottom: 32px;
+  }
+  .contact_textarea {
+    height: 220px;
+    margin-bottom: 36px;
+  }
+  .contact_send_btn {
+    height: 72px;
+    font-size: 20px;
+  }
+  .contact_prototype_text {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 1040px) {
+  .contact_icon_box {
+    width: 54px;
+  }
+  .contact_icon_phone {
+    width: 32px;
+  }
+  .contact_icon_email {
+    width: 34px;
+  }
+  .contact_icon_address {
+    width: 23px;
+  }
+  .contact_item_email {
+    margin-top: 70px;
+  }
+  .contact_item_address {
+    margin-top: 80px;
+  }
+  .contact_line {
+    font-size: 16px;
+  }
+  .contact_item_phone .contact_line_2 {
+    font-size: 15px;
+  }
+  .follow_title {
+    font-size: 18px;
+  }
+  .social_icon_wrapper {
+    font-size: 32px;
+  }
+  .social_label {
+    font-size: 13px;
+  }
+  .social_row {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 860px) {
+  .contact_inner {
+    flex-direction: column;
+    gap: 50px;
+  }
+  .contact_left {
+    width: 100%;
+    margin-top: 0;
+  }
+  .contact_right {
+    width: 100%;
+  }
+  .contact_icon_box {
+    width: 70px;
+  }
+  .contact_icon_phone {
+    width: 40px;
+  }
+  .contact_icon_email {
+    width: 44px;
+  }
+  .contact_icon_address {
+    width: 29px;
+  }
+  .contact_item_email {
+    margin-top: 40px;
+  }
+  .contact_item_address {
+    margin-top: 40px;
+  }
+  .contact_line {
+    font-size: 20px;
+  }
+  .contact_item_phone .contact_line_2 {
+    font-size: 18px;
+  }
+  .follow_wrapper {
+    margin-top: 40px;
+  }
+  .follow_title {
+    font-size: 20px;
+  }
+  .social_icon_wrapper {
+    font-size: 40px;
+  }
+  .social_label {
+    font-size: 16px;
+  }
+  .social_row {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact_gallery_inner {
+    flex-direction: column;
+  }
+  .contact_input {
+    height: 72px;
+    margin-bottom: 22px;
+  }
+  .contact_textarea {
+    height: 190px;
+    margin-bottom: 26px;
+  }
+  .contact_send_btn {
+    height: 62px;
+    font-size: 18px;
+  }
+  .contact_line {
+    font-size: 18px;
+  }
+  .contact_item_phone .contact_line_2 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .contact_icon_box {
+    width: 56px;
+  }
+  .contact_icon_phone {
+    width: 34px;
+  }
+  .contact_icon_email {
+    width: 36px;
+  }
+  .contact_icon_address {
+    width: 25px;
+  }
+  .contact_line {
+    font-size: 16px;
+  }
+  .contact_item_phone .contact_line_2 {
+    font-size: 15px;
+  }
+  .contact_input,
+  .contact_textarea {
+    font-size: 15px;
+  }
+  .contact_prototype_text {
+    font-size: 14px;
+  }
+  .social_row {
+    gap: 18px;
+  }
+}

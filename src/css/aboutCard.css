@@ -1,0 +1,31 @@
+.about_card {
+  min-height: 268px;
+  padding: 75px 20px 40px 29px;
+  background-color: #f4f1ea;
+  display: flex;
+  flex-direction: column;
+}
+.about_card_wide {
+  width: 34.6%;
+}
+.about_card_mid {
+  width: 30.2%;
+}
+.about_card_narrow {
+  width: 31.7%;
+}
+.about_card_title {
+  margin-bottom: 19px;
+  font-family: "Inter", sans-serif;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #283329;
+}
+.about_card_text {
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  white-space: pre-line;
+  color: #6e6e6a;
+}

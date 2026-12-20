@@ -1,0 +1,98 @@
+@media (max-width: 1440px) {
+  .shop_hero_wrapper {
+    height: 480px;
+  }
+  .shop_hero_left {
+    padding-left: 100px;
+  }
+  .shop_hero_title {
+    font-size: 64px;
+  }
+  .shop_hero_sub {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .shop_hero_wrapper {
+    height: 420px;
+  }
+  .shop_hero_left {
+    padding-left: 60px;
+  }
+  .shop_hero_title {
+    font-size: 54px;
+  }
+  .shop_hero_sub {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 1040px) {
+  .shop_hero_wrapper {
+    height: 380px;
+  }
+  .shop_hero_left {
+    padding-left: 40px;
+  }
+  .shop_hero_title {
+    font-size: 46px;
+  }
+  .shop_hero_sub {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 860px) {
+  .shop_hero_wrapper {
+    height: max-content;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .shop_hero_left {
+    width: 100%;
+    height: max-content;
+    padding-left: 5%;
+  }
+  .shop_hero_right {
+    width: 100%;
+    height: 420px;
+    justify-content: center;
+  }
+  .shop_hero_img {
+    max-width: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .shop_hero_title {
+    font-size: 40px;
+  }
+  .shop_hero_sub {
+    font-size: 20px;
+  }
+  .shop_hero_right {
+    height: 340px;
+  }
+}
+
+@media (max-width: 420px) {
+  .shop_hero_title {
+    font-size: 34px;
+  }
+  .shop_hero_sub {
+    font-size: 18px;
+  }
+  .shop_hero_right {
+    height: 280px;
+  }
+}
+
+@media (max-width: 360px) {
+  .shop_hero_title {
+    font-size: 30px;
+  }
+  .shop_hero_sub {
+    font-size: 16px;
+  }
+}

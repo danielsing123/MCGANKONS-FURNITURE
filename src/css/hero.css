@@ -1,0 +1,75 @@
+.main_hero {
+  background-color: #faf8f3;
+  width: 100vw;
+  height: 905px;
+  display: flex;
+  justify-content: center;
+}
+.left_and_right_hero_wrapper {
+  width: 98%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.left_hero_wrapper {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.leftHero_centre_wrapper {
+  width: 100%;
+  height: 58%;
+  margin-top: 85px;
+  padding-left: 69px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.furniture_text_wrapper {
+  display: block;
+  width: 100%;
+  font-family: "Inter", sans-serif;
+  font-size: 84px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  color: #283329;
+}
+.considered_design_wrapper {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #242424;
+}
+.hero_btn_wrapper {
+  height: 63px;
+  display: flex;
+  gap: 21px;
+}
+/* exact button sizes for the hero only */
+.hero_btn_wrapper .btn_filled {
+  width: 212px;
+  height: 63px;
+}
+.hero_btn_wrapper .btn_outline {
+  width: 237px;
+  height: 63px;
+}
+.better_living_text_wrapper {
+  font-size: 17px;
+  color: #6e6e6a;
+}
+.right_hero_wrapper {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero_img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

@@ -1,0 +1,37 @@
+@media (max-width: 900px) {
+  .signup_card.signin_card {
+    height: auto;
+    padding: 90px 0 90px 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .signup_card.signin_card {
+    padding: 60px 0 60px 0;
+  }
+  .signin_title {
+    font-size: 38px;
+  }
+  .signin_sub_text {
+    font-size: 17px;
+  }
+  .forgot_wrapper {
+    width: 86%;
+  }
+  .forgot_text {
+    font-size: 17px;
+  }
+  .login_btn_wrapper {
+    width: 86%;
+  }
+  .login_btn_wrapper .btn_filled {
+    width: 100%;
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 420px) {
+  .signin_title {
+    font-size: 32px;
+  }
+}

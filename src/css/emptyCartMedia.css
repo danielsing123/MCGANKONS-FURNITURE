@@ -1,0 +1,18 @@
+@media (max-width: 639px) {
+  .empty_cart_content {
+    width: calc(100% - 40px);
+    max-width: 640px;
+  }
+  .empty_cart_title,
+  .empty_cart_copy,
+  .empty_cart_primary,
+  .empty_cart_secondary {
+    width: 100%;
+  }
+}
+@media (max-width: 420px) {
+  .empty_cart_content {
+    width: calc(100% - 24px);
+    padding: 40px 24px;
+  }
+}

@@ -1,0 +1,100 @@
+@media (max-width: 1100px) {
+  .checkout_frame {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .checkout_main {
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 16px;
+  }
+
+  .checkout_form,
+  .checkout_summary {
+    width: 100%;
+    max-width: none;
+    flex: none;
+  }
+
+  .checkout_summary {
+    padding: 24px;
+  }
+
+  .checkout_summary_header,
+  .checkout_breakdown_row,
+  .checkout_breakdown_total {
+    padding-right: 0;
+  }
+
+  .checkout_trust {
+    padding-right: 0;
+  }
+
+  .checkout_trust_title {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .checkout_frame {
+    padding: 32px 20px 0;
+  }
+
+  .checkout_header h1 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .checkout_progress {
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+
+  .checkout_field_row {
+    flex-direction: column;
+  }
+
+  .checkout_field_postcode,
+  .checkout_field_card_small {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .checkout_frame {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .checkout_header h1 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .checkout_delivery_card {
+    height: auto;
+    min-height: 64px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .checkout_summary {
+    padding: 20px;
+  }
+
+  .checkout_summary_item img,
+  .checkout_summary_placeholder {
+    width: 88px;
+    height: 88px;
+    flex: 0 0 88px;
+  }
+
+  .checkout_item_name {
+    font-size: 18px;
+  }
+
+  .checkout_breakdown_total strong {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,131 @@
+.main_footer {
+  width: 100%;
+  background-color: #283329;
+  display: flex;
+  justify-content: center;
+  padding: 50px 0 40px 0;
+}
+.footer_inner {
+  width: 89%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer_columns {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.footer_brand_column {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+}
+.footer_logo {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 46px;
+  color: #ffffff;
+}
+.footer_tagline {
+  margin-top: 20px;
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  color: #ffffff;
+}
+.footer_contact_text {
+  margin-top: 26px;
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #ffffff;
+}
+.footer_contact_list {
+  margin-top: 6px;
+  padding-left: 30px;
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 1.9;
+  color: #ffffff;
+}
+.footer_contact_list a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+.footer_links_column {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+}
+.footer_column_title {
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: #ffffff;
+}
+.footer_links_list {
+  margin-top: 30px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.footer_links_list a {
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  color: #d9ddd6;
+  text-decoration: none;
+}
+.footer_links_list a:hover {
+  color: #ffffff;
+}
+.footer_popup_link {
+  cursor: pointer;
+}
+.footer_social_row {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.footer_social_icons {
+  display: flex;
+  gap: 50px;
+}
+.footer_social_item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 46px;
+  color: #ffffff;
+  cursor: pointer;
+}
+/* .facebook_icon {
+  color: rgb(12, 9, 234);
+} */
+.footer_social_item span {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+}
+.footer_copyright {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  color: #ffffff;
+}
+.footer_legal {
+  margin-top: 40px;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: #d9ddd6;
+}
+.footer_line {
+  width: 100%;
+  height: 1px;
+  margin-top: 16px;
+  background-color: rgba(255, 255, 255, 0.25);
+}

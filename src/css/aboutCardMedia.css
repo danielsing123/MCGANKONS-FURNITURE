@@ -1,0 +1,48 @@
+@media (max-width: 1200px) {
+  .about_card {
+    padding: 60px 22px 32px 22px;
+  }
+  .about_card_title {
+    font-size: 21px;
+  }
+  .about_card_text {
+    font-size: 15px;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 1040px) {
+  .about_card {
+    padding: 44px 18px 28px 18px;
+  }
+  .about_card_title {
+    font-size: 19px;
+  }
+  .about_card_text {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 860px) {
+  .available_cards .about_card {
+    width: 100%;
+    min-height: max-content;
+    padding: 36px 5% 36px 5%;
+  }
+  .about_card_title {
+    font-size: 22px;
+  }
+  .about_card_text {
+    max-width: none;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .about_card_title {
+    font-size: 20px;
+  }
+  .about_card_text {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,19 @@
+.bedroom_furniture_page {
+  background-color: var(--bg-ivory);
+}
+
+.bedroom_furniture_frame {
+  padding-top: 18px;
+}
+
+.bedroom_product_section {
+  gap: 18px;
+  border-bottom: 0;
+  padding-bottom: 24px;
+}
+
+.bedroom_furniture_page .furniture_apply_button {
+  background-color: var(--brand-forest);
+  border-color: var(--brand-forest);
+  color: #FFFFFF;
+}

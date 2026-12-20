@@ -1,0 +1,43 @@
+@media (max-width: 900px) {
+  .signup_card.otp_sent_empty_card {
+    height: 900px;
+  }
+}
+
+@media (max-width: 760px) {
+  .otp_sent_box {
+    width: 92%;
+    height: 380px;
+    padding-top: 50px;
+    border-radius: 36px;
+  }
+  .otp_sent_title {
+    font-size: 32px;
+  }
+  .otp_sent_text {
+    font-size: 19px;
+    text-align: center;
+  }
+  .otp_sent_btn_wrapper {
+    width: 70%;
+    height: 56px;
+  }
+  .otp_sent_btn_wrapper .btn_filled {
+    width: 100%;
+    height: 56px;
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 420px) {
+  .otp_sent_box {
+    height: 340px;
+  }
+  .otp_sent_title {
+    font-size: 27px;
+  }
+  .otp_sent_text {
+    font-size: 17px;
+    padding: 0 12px;
+  }
+}

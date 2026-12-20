@@ -1,0 +1,68 @@
+.main_collections {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.collections_inner {
+  width: 89%;
+  display: flex;
+  flex-direction: column;
+}
+.collections_top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 60px;
+}
+.collections_heading_wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.collections_heading {
+  font-family: "Inter", sans-serif;
+  font-size: 64px;
+  font-weight: 500;
+  color: #283329;
+}
+.collections_sub_text {
+  font-family: "Inter", sans-serif;
+  font-size: 19px;
+  color: #6e6e6a;
+}
+.view_all_wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 160px;
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  color: #242424;
+  cursor: pointer;
+}
+.collections_gallery {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 25px;
+  row-gap: 50px;
+}
+.show_more_btn {
+  display: none;
+  width: 200px;
+  height: 54px;
+  margin: 50px auto 0 auto;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  color: #283329;
+  background-color: transparent;
+  border: 1px solid #c9c9c4;
+  cursor: pointer;
+}
+.show_more_btn:hover {
+  background-color: #283329;
+  color: #ffffff;
+}

@@ -1,0 +1,53 @@
+.message_confirmation_page {
+  width: 100%;
+  min-height: 446px;
+  background-color: #ffffff;
+  font-family: "Inter", sans-serif;
+  color: #283329;
+}
+.message_confirmation_content {
+  padding: 44px 55px 36px;
+}
+.message_confirmation_heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.message_confirmation_check {
+  width: 28px;
+  height: 28px;
+  color: #283329;
+  stroke-width: 2;
+}
+.message_confirmation_heading h1 {
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 500;
+  color: #283329;
+}
+.message_confirmation_thank {
+  margin-top: 32px;
+  font-size: 21px;
+  color: #283329;
+}
+.message_confirmation_note {
+  margin-top: 22px;
+  font-size: 18px;
+  color: #283329;
+}
+.message_confirmation_primary {
+  width: 642px;
+  height: 54px;
+  margin-top: 36px;
+}
+.message_confirmation_primary .btn_filled {
+  width: 100%;
+  height: 54px;
+  font-size: 17px;
+  border-radius: 4px;
+  transition: background-color 350ms ease-in-out, border-color 350ms ease-in-out;
+}
+.message_confirmation_primary .btn_filled:hover {
+  background-color: #1f2921;
+  border-color: #1f2921;
+}

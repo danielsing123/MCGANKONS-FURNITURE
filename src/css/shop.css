@@ -1,0 +1,39 @@
+.main_shop {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.shop_inner {
+  width: 97%;
+  display: flex;
+  flex-direction: column;
+}
+.sort_row {
+  margin-bottom: 23px;
+  display: flex;
+  justify-content: flex-end;
+}
+.sort_btn {
+  width: 280px;
+  height: 60px;
+  font-family: "Inter", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  color: #242424;
+  background-color: transparent;
+  border: 1px solid #c9c9c4;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.shop_body {
+  display: flex;
+  gap: 31px;
+}
+.products_grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 41px;
+  row-gap: 80px;
+  align-content: start;
+}

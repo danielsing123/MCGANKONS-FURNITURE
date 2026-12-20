@@ -1,0 +1,67 @@
+@media (max-width: 900px) {
+  .signup_card {
+    width: 92%;
+  }
+}
+
+@media (max-width: 700px) {
+  .signup_top {
+    height: 100px;
+    padding-left: 5%;
+  }
+  .signup_card {
+    padding: 80px 0 70px 0;
+  }
+  .signup_title {
+    font-size: 40px;
+  }
+  .signup_sub_text {
+    font-size: 17px;
+  }
+  .signup_card .form_field {
+    width: 86%;
+  }
+  .create_btn_wrapper {
+    width: 70%;
+  }
+  .create_btn_wrapper .btn_filled {
+    width: 100%;
+    font-size: 22px;
+  }
+  .signup_agree_text {
+    font-size: 15px;
+  }
+  .signup_login_text {
+    font-size: 17px;
+    margin-top: 44px;
+  }
+  .or_row {
+    width: 80%;
+  }
+  .social_login_btn {
+    width: 100%;
+  }
+  .social_login_wrapper {
+    width: 80%;
+  }
+}
+
+@media (max-width: 420px) {
+  .signup_title {
+    font-size: 32px;
+  }
+  .signup_card .form_input,
+  .signup_card .password_input {
+    font-size: 17px;
+    padding: 0 20px;
+  }
+  .signup_card .form_error_text {
+    font-size: 13px;
+  }
+  .signup_agree_text {
+    font-size: 13px;
+  }
+  .social_login_btn {
+    font-size: 15px;
+  }
+}

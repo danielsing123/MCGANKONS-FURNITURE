@@ -1,0 +1,161 @@
+@media (max-width: 1440px) {
+  .main_hero {
+    height: 800px;
+  }
+  .leftHero_centre_wrapper {
+    margin-top: 70px;
+  }
+  .furniture_text_wrapper {
+    font-size: 74px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .main_hero {
+    height: 720px;
+  }
+  .leftHero_centre_wrapper {
+    padding-left: 40px;
+    margin-top: 55px;
+  }
+  .furniture_text_wrapper {
+    font-size: 66px;
+  }
+  .considered_design_wrapper {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 1040px) {
+  .main_hero {
+    height: 660px;
+  }
+  .leftHero_centre_wrapper {
+    margin-top: 45px;
+  }
+  .furniture_text_wrapper {
+    font-size: 60px;
+  }
+  .hero_btn_wrapper {
+    gap: 14px;
+  }
+  .hero_btn_wrapper .btn_filled {
+    width: 180px;
+  }
+  .hero_btn_wrapper .btn_outline {
+    width: 205px;
+  }
+}
+
+@media (max-width: 960px) {
+  .main_hero {
+    height: 620px;
+  }
+  .leftHero_centre_wrapper {
+    padding-left: 30px;
+    margin-top: 35px;
+  }
+  .furniture_text_wrapper {
+    font-size: 54px;
+  }
+  .hero_btn_wrapper {
+    height: 56px;
+    gap: 12px;
+  }
+  .hero_btn_wrapper .btn_filled {
+    width: 165px;
+    height: 56px;
+  }
+  .hero_btn_wrapper .btn_outline {
+    width: 190px;
+    height: 56px;
+  }
+}
+
+/* the picture moves under the text */
+@media (max-width: 860px) {
+  .main_hero {
+    height: max-content;
+  }
+  .left_and_right_hero_wrapper {
+    height: max-content;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .left_hero_wrapper {
+    width: 100%;
+    height: max-content;
+  }
+  .leftHero_centre_wrapper {
+    height: 360px;
+    margin-top: 0;
+    padding-left: 5%;
+  }
+  .furniture_text_wrapper {
+    width: 60%;
+  }
+  .right_hero_wrapper {
+    width: 100%;
+    height: 520px;
+  }
+  .hero_img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .furniture_text_wrapper {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 600px) {
+  .leftHero_centre_wrapper {
+    height: 340px;
+  }
+  .furniture_text_wrapper {
+    width: 100%;
+    font-size: 42px;
+  }
+  .considered_design_wrapper {
+    font-size: 16px;
+  }
+  .better_living_text_wrapper {
+    font-size: 15px;
+  }
+  .right_hero_wrapper {
+    height: 440px;
+  }
+}
+
+@media (max-width: 420px) {
+  .furniture_text_wrapper {
+    font-size: 38px;
+  }
+  .right_hero_wrapper {
+    height: 360px;
+  }
+  .hero_btn_wrapper {
+    gap: 10px;
+  }
+  .hero_btn_wrapper .btn_filled {
+    width: 150px;
+  }
+  .hero_btn_wrapper .btn_outline {
+    width: 175px;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero_btn_wrapper {
+    gap: 8px;
+  }
+  .hero_btn_wrapper .btn_filled {
+    width: 125px;
+    font-size: 14px;
+  }
+  .hero_btn_wrapper .btn_outline {
+    width: 150px;
+    font-size: 14px;
+  }
+}

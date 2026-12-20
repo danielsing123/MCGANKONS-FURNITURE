@@ -1,0 +1,96 @@
+.delivery_overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background-color: transparent;
+  /* background-color: green; */
+}
+.delivery_popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10001;
+  width: 720px;
+  height: 415px;
+  padding: var(--spacing-40);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-20);
+  background-color: var(--surface-ivory-3);
+  border-radius: var(--radius-8);
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  font-family: var(--font-inter);
+  color: var(--text-forest-5);
+}
+.delivery_title {
+  width: 640px;
+  height: 45px;
+  font-family: var(--font-inter);
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 140%;
+  letter-spacing: 0;
+  color: var(--text-forest-5);
+}
+.delivery_text {
+  width: 640px;
+  height: 50px;
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0;
+  color: var(--text-forest-5);
+}
+.delivery_contact {
+  width: 640px;
+  height: 56px;
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 0;
+  color: var(--text-forest-5);
+}
+.delivery_btn_filled,
+.delivery_btn_outline {
+  width: 640px;
+  height: 52px;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: var(--radius-4);
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    background-color 350ms ease-in-out,
+    color 350ms ease-in-out;
+}
+.delivery_btn_filled {
+  text-decoration: none;
+  background-color: var(--brand-forest-4);
+  color: var(--surface-ivory-2);
+}
+.delivery_btn_filled:hover {
+  background-color: #283329;
+}
+.delivery_btn_outline {
+  background-color: transparent;
+  color: var(--text-forest-5);
+}
+.delivery_btn_outline:hover {
+  color: #ffffff;
+  background-color: #283329;
+}

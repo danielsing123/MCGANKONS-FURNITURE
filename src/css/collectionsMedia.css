@@ -1,0 +1,140 @@
+@media (max-width: 1440px) {
+  .collections_heading {
+    font-size: 56px;
+  }
+  .view_all_wrapper {
+    margin-right: 110px;
+  }
+  .collection_card_img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .collections_heading {
+    font-size: 48px;
+  }
+  .collections_sub_text {
+    font-size: 17px;
+  }
+  .view_all_wrapper {
+    margin-right: 60px;
+  }
+  .collections_gallery {
+    column-gap: 18px;
+  }
+  .collection_card_img {
+    height: 260px;
+  }
+  .collection_card_title,
+  .collection_card_link {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 1040px) {
+  .collections_heading {
+    font-size: 42px;
+  }
+  .view_all_wrapper {
+    margin-right: 20px;
+  }
+  .collections_gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .collection_card_img {
+    height: 300px;
+  }
+  .card_4 {
+    display: none;
+  }
+  .collections_gallery.show_all .card_4 {
+    display: flex;
+  }
+  .show_more_btn {
+    display: block;
+  }
+}
+
+@media (max-width: 760px) {
+  .collections_heading {
+    font-size: 36px;
+  }
+  .collections_sub_text {
+    font-size: 15px;
+  }
+  .view_all_wrapper {
+    margin-right: 0;
+    font-size: 15px;
+  }
+  .collections_gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .collection_card_img {
+    height: 280px;
+  }
+  .card_3 {
+    display: none;
+  }
+  .collections_gallery.show_all .card_3 {
+    display: flex;
+  }
+}
+
+@media (max-width: 600px) {
+  .collections_top {
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+  .collections_heading {
+    font-size: 32px;
+  }
+  .collection_card_img {
+    height: 230px;
+  }
+  .collection_card_title,
+  .collection_card_link {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 520px) {
+  .collections_gallery {
+    grid-template-columns: 1fr;
+  }
+  .collection_card_img {
+    height: 300px;
+  }
+  .card_2 {
+    display: none;
+  }
+  .collections_gallery.show_all .card_2 {
+    display: flex;
+  }
+  .collection_card_title,
+  .collection_card_link {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 420px) {
+  .collections_heading {
+    font-size: 28px;
+  }
+  .collection_card_img {
+    height: 260px;
+  }
+}
+
+@media (max-width: 360px) {
+  .collections_heading {
+    font-size: 25px;
+  }
+  .collection_card_img {
+    height: 230px;
+  }
+  .show_more_btn {
+    width: 170px;
+  }
+}

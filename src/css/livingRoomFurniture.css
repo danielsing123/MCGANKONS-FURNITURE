@@ -1,0 +1,19 @@
+.living_room_furniture_page {
+  background-color: var(--bg-ivory);
+}
+
+.living_room_furniture_frame {
+  padding-top: 18px;
+}
+
+.living_room_breadcrumb {
+  margin: 0 0 18px;
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.living_room_product_section {
+  gap: 18px;
+}

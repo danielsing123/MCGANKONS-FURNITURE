@@ -1,0 +1,29 @@
+.collection_card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+.collection_card_img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+.collection_card_title {
+  margin-top: 28px;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  color: #242424;
+}
+.collection_card_link {
+  margin-top: 14px;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  color: #6e6e6a;
+}
+.collection_card:hover .collection_card_title,
+.collection_card:hover .collection_card_link {
+  font-weight: 600;
+  color: #283329;
+}

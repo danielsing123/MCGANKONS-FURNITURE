@@ -1,0 +1,70 @@
+@media (max-width: 1200px) {
+  .headerLinksWrapper {
+    gap: 3.3vw;
+  }
+  .search_Cart_wrapper {
+    gap: 4vw;
+  }
+}
+
+/* Contact hides and menu icon appears */
+@media (max-width: 760px) {
+  .navContact {
+    display: none;
+  }
+  .navMenuWrapper {
+    display: flex;
+    align-items: center;
+  }
+  .mcgankons_text_wrapper {
+    font-size: 24px;
+  }
+  .search_Cart_wrapper {
+    gap: 3vw;
+  }
+}
+
+/* About hides */
+@media (max-width: 660px) {
+  .navAbout {
+    display: none;
+  }
+}
+
+/* Shop hides, only Home and menu icon remain */
+@media (max-width: 560px) {
+  .navShop {
+    display: none;
+  }
+  .innerHeaderWithUnderline {
+    width: 94%;
+  }
+}
+
+@media (max-width: 480px) {
+  .mcgankons_text_wrapper {
+    font-size: 22px;
+  }
+  .navPageWrapper,
+  .search_text,
+  .cart_text {
+    font-size: 15px;
+  }
+}
+
+/* The word Search hides, the search icon stays */
+@media (max-width: 440px) {
+  .search_text {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .mcgankons_text_wrapper {
+    font-size: 19px;
+  }
+  .navPageWrapper,
+  .cart_text {
+    font-size: 13px;
+  }
+}

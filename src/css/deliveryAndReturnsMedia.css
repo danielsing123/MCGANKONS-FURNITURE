@@ -1,0 +1,31 @@
+@media (max-width: 700px) {
+  .delivery_returns_content {
+    padding: 36px 5%;
+  }
+  .delivery_returns_title {
+    font-size: 34px;
+  }
+  .delivery_returns_copy {
+    font-size: 18px;
+  }
+  .delivery_returns_copy br {
+    display: none;
+  }
+  .delivery_returns_phone,
+  .delivery_returns_email {
+    font-size: 18px;
+  }
+  .delivery_returns_primary {
+    width: 100%;
+  }
+}
+@media (max-width: 420px) {
+  .delivery_returns_title {
+    font-size: 30px;
+  }
+  .delivery_returns_copy,
+  .delivery_returns_phone,
+  .delivery_returns_email {
+    font-size: 16px;
+  }
+}

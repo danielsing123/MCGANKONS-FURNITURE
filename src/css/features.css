@@ -1,0 +1,51 @@
+.main_features {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.features_wrapper {
+  width: 97%;
+  height: 138px;
+  background-color: #f0efe9;
+  display: flex;
+  align-items: center;
+}
+.feature_item {
+  width: 33.33%;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+.feature_line {
+  border-right: 1px solid #dcdcd6;
+}
+.feature_icon_wrapper {
+  font-size: 40px;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+}
+.feature_svg_icon {
+  width: 1em;
+  height: 1em;
+}
+.icon_payment {
+  font-size: 54px;
+}
+.feature_text_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.feature_title {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  color: #242424;
+}
+.feature_sub_text {
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  color: #6e6e6a;
+}

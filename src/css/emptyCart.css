@@ -1,0 +1,89 @@
+.empty_cart_page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: var(--surface-ivory-2);
+}
+.empty_cart_content {
+  width: 640px;
+  height: 314px;
+  padding: var(--spacing-40);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-20);
+  background-color: var(--surface-ivory-3);
+  border-radius: var(--radius-8);
+}
+.empty_cart_title {
+  width: 560px;
+  height: 45px;
+  font-family: var(--font-inter);
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: var(--text-forest-5);
+}
+.empty_cart_copy {
+  width: 560px;
+  height: 25px;
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: var(--text-forest-5);
+}
+.empty_cart_primary {
+  width: 560px;
+  height: 52px;
+  padding: var(--spacing-14) 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0px;
+  border: none;
+  border-radius: var(--radius-4);
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--surface-ivory-2);
+  background-color: var(--brand-forest-4);
+  cursor: pointer;
+  transition: background-color 350ms ease-in-out;
+}
+.empty_cart_primary:hover {
+  background-color: #1f2921;
+}
+.empty_cart_secondary {
+  width: 560px;
+  height: 52px;
+  padding: var(--spacing-14) 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0px;
+  border: none;
+  border-radius: var(--radius-4);
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--text-forest-5);
+  background-color: transparent;
+  cursor: pointer;
+  transition:
+    background-color 350ms ease-in-out,
+    color 350ms ease-in-out;
+}
+.empty_cart_secondary:hover {
+  color: var(--surface-ivory-2);
+  background-color: var(--text-forest-5);
+}

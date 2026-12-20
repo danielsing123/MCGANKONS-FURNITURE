@@ -1,0 +1,31 @@
+@media (max-width: 700px) {
+  .order_confirmation_content {
+    padding: 36px 5%;
+  }
+  .order_confirmation_heading h1 {
+    font-size: 34px;
+  }
+  .order_confirmation_thank {
+    font-size: 18px;
+  }
+  .order_confirmation_note {
+    font-size: 16px;
+  }
+  .order_confirmation_primary {
+    width: 100%;
+  }
+}
+@media (max-width: 420px) {
+  .order_confirmation_heading {
+    align-items: flex-start;
+  }
+  .order_confirmation_heading h1 {
+    font-size: 27px;
+  }
+  .order_confirmation_check {
+    margin-top: 2px;
+  }
+  .order_confirmation_price {
+    font-size: 28px;
+  }
+}

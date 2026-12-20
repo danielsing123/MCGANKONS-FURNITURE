@@ -1,0 +1,25 @@
+@media (max-width: 639px) {
+  .successful_profile_change_card {
+    width: calc(100% - 40px);
+    max-width: 640px;
+  }
+  .successful_profile_change_title,
+  .successful_profile_change_message,
+  .successful_profile_change_button {
+    width: 100%;
+  }
+}
+@media (max-width: 420px) {
+  .successful_profile_change_card {
+    width: calc(100% - 24px);
+    height: auto;
+    padding: 40px 24px;
+  }
+  .successful_profile_change_title {
+    height: auto;
+    font-size: 27px;
+  }
+  .successful_profile_change_message {
+    height: auto;
+  }
+}

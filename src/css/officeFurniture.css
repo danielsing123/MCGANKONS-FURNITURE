@@ -1,0 +1,19 @@
+.office_furniture_page {
+  background-color: var(--bg-ivory);
+}
+
+.office_furniture_frame {
+  padding-top: 18px;
+}
+
+.office_product_section {
+  gap: 18px;
+  border-bottom: 0;
+  padding-bottom: 24px;
+}
+
+.office_furniture_page .furniture_apply_button {
+  background-color: #FFFFFF;
+  border-color: var(--border-control);
+  color: var(--ink-primary);
+}

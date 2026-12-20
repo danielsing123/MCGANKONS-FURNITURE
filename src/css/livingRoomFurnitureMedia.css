@@ -1,0 +1,80 @@
+@media (max-width: 1439px) {
+  .living_room_furniture_frame {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1040px) {
+  .living_room_furniture_frame {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .furniture_results,
+  .furniture_product_grid {
+    width: 720px;
+    flex-basis: 720px;
+  }
+}
+
+@media (max-width: 860px) {
+  .furniture_shop_layout {
+    flex-direction: column;
+  }
+
+  .furniture_sidebar {
+    width: 100%;
+  }
+
+  .furniture_results,
+  .furniture_product_grid {
+    width: 100%;
+    flex-basis: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .living_room_furniture_frame {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .furniture_tabs {
+    overflow-x: auto;
+  }
+
+  .furniture_toolbar {
+    height: auto;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px 0;
+  }
+
+  .furniture_product_grid {
+    flex-direction: column;
+  }
+
+  .furniture_card,
+  .furniture_card_image,
+  .furniture_card_image_placeholder,
+  .furniture_card_button {
+    width: 100%;
+  }
+
+  .furniture_pagination_row {
+    height: auto;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px 0;
+  }
+
+  .furniture_service_promises {
+    height: auto;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+    padding: 18px 16px 24px;
+  }
+}

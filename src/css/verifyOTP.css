@@ -1,0 +1,60 @@
+.signup_card.verify_card {
+  height: 1393px;
+  padding: 0;
+  justify-content: center;
+}
+.verify_title {
+  font-family: "Inter", sans-serif;
+  font-size: 52px;
+  font-weight: 600;
+  color: #283329;
+}
+.verify_sub_text {
+  margin-top: 14px;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  line-height: 1.25;
+  text-align: center;
+  color: #283329;
+}
+.otp_boxes_row {
+  margin-top: 28px;
+  display: flex;
+  gap: 19px;
+}
+.otp_box {
+  width: 66px;
+  height: 68px;
+  font-family: "Inter", sans-serif;
+  font-size: 34px;
+  text-align: center;
+  color: #000000;
+  background-color: #fdfdfd;
+  border: 3px solid #767676;
+  border-radius: 14px;
+  outline: none;
+}
+.otp_box:focus {
+  border-color: #283329;
+}
+.verify_btn_wrapper {
+  width: 516px;
+  height: 61px;
+  margin-top: 69px;
+}
+.verify_btn_wrapper .btn_filled {
+  width: 516px;
+  height: 61px;
+  font-size: 26px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+.resend_text {
+  margin-top: 44px;
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  color: #283329;
+}
+.signup_login_text.verify_login_text {
+  margin-top: 56px;
+}

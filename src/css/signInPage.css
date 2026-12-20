@@ -1,0 +1,55 @@
+.signup_card.signin_card {
+  height: 1393px;
+  padding: 0 0 88px 0;
+  justify-content: center;
+}
+.signin_title {
+  font-family: "Inter", sans-serif;
+  font-size: 52px;
+  font-weight: 600;
+  color: #283329;
+}
+.signin_sub_text {
+  margin-top: 12px;
+  margin-bottom: 26px;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  line-height: 1.15;
+  text-align: center;
+  color: #283329;
+}
+.forgot_wrapper {
+  width: 620px;
+  margin-top: 8px;
+  text-align: right;
+}
+.forgot_text {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  color: #283329;
+  cursor: pointer;
+}
+.login_btn_wrapper {
+  width: 620px;
+  height: 61px;
+  margin-top: 40px;
+}
+.login_btn_wrapper .btn_filled {
+  width: 620px;
+  height: 61px;
+  font-size: 26px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+.signin_or_row {
+  margin-top: 36px;
+}
+.signin_social_wrapper {
+  margin-top: 54px;
+}
+.signin_social_wrapper .social_login_btn:first-child {
+  height: 65px;
+}
+.signin_social_wrapper .social_login_btn:last-child {
+  height: 60px;
+}

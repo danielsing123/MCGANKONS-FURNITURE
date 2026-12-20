@@ -1,0 +1,62 @@
+.guest_btn_wrapper {
+  height: 62px;
+  margin-right: 24px;
+  display: flex;
+  gap: 21px;
+}
+.guest_btn_wrapper .btn_filled {
+  width: 212px;
+  height: 62px;
+}
+.guest_btn_wrapper .btn_outline {
+  width: 219px;
+  height: 62px;
+}
+
+@media (max-width: 1040px) {
+  .guest_btn_wrapper {
+    margin-right: 0;
+    gap: 14px;
+  }
+  .guest_btn_wrapper .btn_filled {
+    width: 170px;
+    height: 54px;
+  }
+  .guest_btn_wrapper .btn_outline {
+    width: 175px;
+    height: 54px;
+  }
+}
+
+@media (max-width: 760px) {
+  .guest_btn_wrapper {
+    height: 46px;
+    gap: 10px;
+  }
+  .guest_btn_wrapper .btn_filled {
+    width: 120px;
+    height: 46px;
+    padding: 0;
+  }
+  .guest_btn_wrapper .btn_outline {
+    width: 120px;
+    height: 46px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .guest_btn_wrapper {
+    gap: 8px;
+  }
+  .guest_btn_wrapper .btn_filled {
+    width: 96px;
+    height: 42px;
+    font-size: 14px;
+  }
+  .guest_btn_wrapper .btn_outline {
+    width: 96px;
+    height: 42px;
+    font-size: 14px;
+  }
+}

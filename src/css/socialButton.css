@@ -1,0 +1,25 @@
+.social_login_btn {
+  width: 535px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: #3a3a3a;
+  background-color: #ececec;
+  border: 1px solid #ececec;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.social_login_btn:hover {
+  background-color: #283329;
+  border-color: #283329;
+  color: #ffffff;
+}
+.social_login_icon {
+  display: flex;
+  font-size: 25px;
+}

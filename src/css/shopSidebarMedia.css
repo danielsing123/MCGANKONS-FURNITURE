@@ -1,0 +1,124 @@
+@media (max-width: 1440px) {
+  .shop_sidebar {
+    width: 270px;
+    padding-left: 26px;
+    padding-right: 24px;
+  }
+  .sidebar_title {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .shop_sidebar {
+    width: 230px;
+    padding-left: 20px;
+    padding-right: 18px;
+  }
+  .sidebar_title {
+    font-size: 23px;
+  }
+  .category_text {
+    font-size: 16px;
+  }
+  .filter_title,
+  .colour_title {
+    font-size: 21px;
+  }
+  .price_checkbox {
+    width: 30px;
+    height: 22px;
+  }
+  .price_text {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 1040px) {
+  .shop_sidebar {
+    width: 200px;
+    padding-left: 16px;
+    padding-right: 14px;
+  }
+  .sidebar_title {
+    font-size: 21px;
+  }
+  .category_icon {
+    width: 22px;
+    height: 18px;
+  }
+  .category_text {
+    font-size: 14px;
+  }
+  .category_item {
+    gap: 10px;
+  }
+  .colour_list {
+    gap: 8px;
+  }
+  .colour_dot {
+    width: 22px;
+    height: 17px;
+  }
+}
+
+@media (max-width: 860px) {
+  .shop_sidebar {
+    width: 100%;
+    padding: 28px 5% 40px 5%;
+  }
+  .sidebar_title {
+    font-size: 26px;
+  }
+  .category_list {
+    gap: 28px;
+  }
+  .category_icon {
+    width: 27px;
+    height: 22px;
+  }
+  .category_text {
+    font-size: 17px;
+  }
+  .category_item {
+    gap: 14px;
+  }
+  .filter_title {
+    margin-top: 60px;
+    font-size: 22px;
+  }
+  .filter_price_title {
+    margin-top: 20px;
+  }
+  .price_list {
+    gap: 22px;
+  }
+  .price_checkbox {
+    width: 34px;
+    height: 24px;
+  }
+  .price_text {
+    font-size: 16px;
+  }
+  .colour_title {
+    margin-top: 44px;
+    font-size: 22px;
+  }
+  .colour_list {
+    gap: 13px;
+  }
+  .colour_dot {
+    width: 26px;
+    height: 20px;
+  }
+  .shop_sidebar .btn_outline {
+    width: 230px;
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 420px) {
+  .shop_sidebar .btn_outline {
+    width: 100%;
+  }
+}

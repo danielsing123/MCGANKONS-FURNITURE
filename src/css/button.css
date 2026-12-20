@@ -1,0 +1,30 @@
+.btn_filled,
+.btn_outline {
+  height: 56px;
+  padding: 0 40px;
+  border-radius: 4px;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.btn_filled {
+  background-color: #283329;
+  color: #ffffff;
+  border: 1px solid #283329;
+}
+
+.btn_outline {
+  background-color: transparent;
+  color: #283329;
+  border: 1px solid #c9c9c4;
+  transition: all 350ms ease-in-out;
+}
+
+.btn_outline:hover {
+  background-color: #283329;
+  color: #ffffff;
+  border-color: #283329;
+}

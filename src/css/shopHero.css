@@ -1,0 +1,46 @@
+.main_shop_hero {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.shop_hero_wrapper {
+  width: 98%;
+  height: 527px;
+  display: flex;
+  justify-content: space-between;
+}
+.shop_hero_left {
+  width: 50%;
+  height: 100%;
+  padding-left: 138px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.shop_hero_title {
+  display: block;
+  font-family: "Inter", sans-serif;
+  font-size: 72px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: #283329;
+}
+.shop_hero_sub {
+  margin-top: 14px;
+  font-family: "Inter", sans-serif;
+  font-size: 36px;
+  line-height: 1;
+  color: #242424;
+}
+.shop_hero_right {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+.shop_hero_img {
+  width: 100%;
+  max-width: 704px;
+  height: 100%;
+  object-fit: cover;
+}
